@@ -1,0 +1,7 @@
+id=meta-overlayfs
+metamodule=1
+name=OverlayFS MetaModule
+version=1.3.2
+versionCode=13200
+author=KernelSU Developers
+description=An implementation of a metamodule using OverlayFS for KernelSU
